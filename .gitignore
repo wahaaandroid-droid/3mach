@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# エディタ・ツール
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vercel（CLIでローカルに生成される場合）
+.vercel
+
+# ログ
+*.log
+npm-debug.log*
